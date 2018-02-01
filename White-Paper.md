@@ -32,7 +32,7 @@ Cross chains double-spending is prevented through the novel application of a pro
 
 Figure 1. Whole Network & Split Network Maps
 
-	Additionally, the network provides a deterministic approach for new network nodes, that means generated addresses have a pre-defined proof-of-position, as a countermeasure to new addresses acting as a means of bypassing the stringent network location verification.  This pre-defined network location can be broken through transacting in the network, as this is the method that allows for movement of network nodes.  This enables any address to be in any location, meaning that the starting location should only prevent malice on the network and not decrease accessibility.  Position in the network is malleable, however, this movement can only take place through transactions on the blockchain and can only move an address to a new network location on the network the address is currently on.
+Additionally, the network provides a deterministic approach for new network nodes, that means generated addresses have a pre-defined proof-of-position, as a countermeasure to new addresses acting as a means of bypassing the stringent network location verification.  This pre-defined network location can be broken through transacting in the network, as this is the method that allows for movement of network nodes.  This enables any address to be in any location, meaning that the starting location should only prevent malice on the network and not decrease accessibility.  Position in the network is malleable, however, this movement can only take place through transactions on the blockchain and can only move an address to a new network location on the network the address is currently on.
 	This malleability allows for the network to reshape when network splits occur, as network nodes will seek to optimize their location in the network.  This reshaping will create condensed clusters of machines based on real-world locations, creating fault tolerance as network nodes learn to compensate for network splits.  This will create concentrated groups of nodes based on real-world locations, that will reach out with tendrils into the main network when the network allows it.  Network nodes will also follow a system of shuffling to prevent precise geotagging of transactional nodes on the network.
 
 
@@ -46,7 +46,7 @@ The structure of distributed chain mimics that of a traditional blockchain, howe
 
 Figure 2. Parallel Blockchain
 
-	A transaction occurring on two parallel chains could allow for a double spend as each chain would only be aware of the transaction occurring on it.  This problem is solved with the application of proof-of-position, which enables parallel chain to ensure transactions can only occur on one half.  Network nodes have a position and miners build network maps to ensure that on network splits, only nodes on one network can transact, thus preventing transactions from occurring on multiple parallel chains.
+A transaction occurring on two parallel chains could allow for a double spend as each chain would only be aware of the transaction occurring on it.  This problem is solved with the application of proof-of-position, which enables parallel chain to ensure transactions can only occur on one half.  Network nodes have a position and miners build network maps to ensure that on network splits, only nodes on one network can transact, thus preventing transactions from occurring on multiple parallel chains.
 
 
 ##  Ensuring Parallel Chain Integrity
