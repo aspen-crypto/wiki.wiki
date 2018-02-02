@@ -29,8 +29,8 @@ A distributed network fundamentally requires the ability for network splits, thi
 Cross chains double-spending is prevented through the novel application of a proof-of-position, that allows for network nodes to prove their network location based on the blockchain before any split.  This allows for miners to prove that a transaction in a rhizome is valid based on whether the node sending the file was located in that network at the time of the split.  This allows for the network to verify which rhizome a transactor was on and enables the network to prevent cross network double spends.  As nodes go offline and the network reshapes the proof-of-location will change, as nodes provide a list of network neighbors which the miners cross-check to build out simple network maps, this allows for loss of neighbors that would allow a network split.
 
 
-
-Figure 1. Whole Network & Split Network Maps
+![](https://drive.google.com/file/d/1wdzQXqY-rzdgxi8zD-zBzvuOCf-3kDFf/view?usp=sharing)
+Figure 2. Whole Network & Split Network Maps
 
 Additionally, the network provides a deterministic approach for new network nodes, that means generated addresses have a pre-defined proof-of-position, as a countermeasure to new addresses acting as a means of bypassing the stringent network location verification.  This pre-defined network location can be broken through transacting in the network, as this is the method that allows for movement of network nodes.  This enables any address to be in any location, meaning that the starting location should only prevent malice on the network and not decrease accessibility.  Position in the network is malleable, however, this movement can only take place through transactions on the blockchain and can only move an address to a new network location on the network the address is currently on.
 	This malleability allows for the network to reshape when network splits occur, as network nodes will seek to optimize their location in the network.  This reshaping will create condensed clusters of machines based on real-world locations, creating fault tolerance as network nodes learn to compensate for network splits.  This will create concentrated groups of nodes based on real-world locations, that will reach out with tendrils into the main network when the network allows it.  Network nodes will also follow a system of shuffling to prevent precise geotagging of transactional nodes on the network.
@@ -44,7 +44,7 @@ The traditional blockchain works as a continuous chain of transactions, that cou
 
 The structure of distributed chain mimics that of a traditional blockchain, however it allows for another transactional network to exist concurrently with the main chain.  Both of these parallel chains have the same root hash, but have a different set of transactions occurring in each.  A parallel chain is accepted to the main chain by appending the final hash output of the parallel chain to the current final hash of the main chain and then hashing the string.  This is then has a nonce added to complete the hash to the current difficulty, which acts as proof that the parallel chain has been accepted.
 
-Figure 2. Parallel Blockchain
+Figure 3. Parallel Blockchain
 
 A transaction occurring on two parallel chains could allow for a double spend as each chain would only be aware of the transaction occurring on it.  This problem is solved with the application of proof-of-position, which enables parallel chain to ensure transactions can only occur on one half.  Network nodes have a position and miners build network maps to ensure that on network splits, only nodes on one network can transact, thus preventing transactions from occurring on multiple parallel chains.
 
