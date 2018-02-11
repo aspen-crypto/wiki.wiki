@@ -1,4 +1,4 @@
-## HALT
+## HALT:
 Ends the VM's internal loop. The program will stop when it either runs out of code or hits a HALT.
 
 ## ICONST:
@@ -13,11 +13,11 @@ Pops the top two values (integers) off of the stack, subtracts the lower from th
 ## IMULT:
 Same as IADD and ISUB, but pushes the product instead.
 
-## IDIV
+## IDIV:
 Same as IADD and ISUB, but pushes the quotient of the upper value divided by the lower value to the stack.
 
-## PRINT
+## PRINT:
 Pops the top of the stack and outputs it to the console.
 
-## POP
+## POP:
 Pops the top of the stack.
