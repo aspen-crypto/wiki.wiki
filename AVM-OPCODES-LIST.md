@@ -2,7 +2,7 @@
 Ends the VM's internal loop. The program will stop when it either runs out of code or hits a HALT.
 
 ## ICONST:
-Pushes an integer to the top of the stack; has one operand, _value_.
+Pushes an integer to the top of the stack; has one operand, _value_. When the code hits an ICONST, it assumes that the next code in the list will be the operand.
 
 ## IADD:
 Pops the top two values (integers) off of the stack, adds them, then pushes the result to the top of the stack.
