@@ -3,4 +3,4 @@
 * [White Paper](https://github.com/aspen-crypto/wiki/wiki/White-Paper)
 
 ### Implementation
-* [Opcodes](https://github.com/aspen-crypto/wiki/wiki/AVM-OPCODES-LIST)
+* [AVM Opcodes](https://github.com/aspen-crypto/wiki/wiki/AVM-OPCODES-LIST)
